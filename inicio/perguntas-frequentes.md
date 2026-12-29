@@ -52,4 +52,4 @@ Essa parte não está pronta. A opção aparece desligada no instalador.
 
 ## Dá para mandar uma imagem para um computador ligado, sem ir até ele?
 
-A implantação de imagens está em testes em laboratório. Pelo site, isso hoje é só uma simulação: nada é enviado nem apagado. Veja [Simular pelo site](../imagens/simular-pelo-site.md).
+Sim, se ele já tiver o agente. A implantação de imagens ainda está em testes em laboratório. Veja [Implantar pelo site](../imagens/simular-pelo-site.md).

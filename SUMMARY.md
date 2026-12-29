@@ -67,7 +67,7 @@
   * [Etapa Reiniciar o computador](imagens/etapas/reiniciar-o-computador.md)
 * [Implantar pelo WinPE](imagens/implantar-pelo-winpe.md)
 * [Usar a tela do WinPE](imagens/tela-do-winpe.md)
-* [Simular pelo site](imagens/simular-pelo-site.md)
+* [Implantar pelo site](imagens/simular-pelo-site.md)
 * [Acompanhar uma implantação de imagem](imagens/acompanhar.md)
 * [Recomeçar uma implantação](imagens/recomecar.md)
 

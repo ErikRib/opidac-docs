@@ -19,7 +19,7 @@ A implantação de imagens está em testes em laboratório.
 | O que | Limite |
 |---|---|
 | Computadores por implantação de programa | 2.000 |
-| Computadores por simulação de imagem | 128 |
+| Computadores por envio ou simulação de imagem | 128 |
 | Computadores por código de instalação | 10.000 |
 | Downloads ao mesmo tempo | 8 no padrão, até 200 |
 | Condições por etapa | 10 |
